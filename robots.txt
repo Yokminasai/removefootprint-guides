@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yokminasai.github.io/removefootprint-guides/sitemap.xml
